@@ -1,0 +1,39 @@
+# --- Security & Credentials (CRITICAL) ---
+.env
+*.pem
+*.aws/
+credentials
+secrets.json
+
+# --- Python Environment ---
+venv/
+env/
+.venv/
+bin/
+lib/
+include/
+share/
+pip-selfcheck.json
+
+# --- Project Specific Data & State ---
+# These are local state files that should stay on your machine
+checkpoint.txt
+semantic_cache.json
+*.db
+*.log
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# --- IDE & System Files ---
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# --- Build & Distribution ---
+dist/
+build/
+*.egg-info/
